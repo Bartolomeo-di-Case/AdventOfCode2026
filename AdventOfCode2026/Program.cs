@@ -4,7 +4,7 @@
 	{
 		public static void Main(string[] args)
 		{
-			Console.WriteLine(DustyShed.PartTwo());
+			Console.WriteLine(FulminatingFarmland.PartTwo());
 		}
 	}
 };
